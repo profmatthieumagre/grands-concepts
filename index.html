@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grandes définitions politiques & sociales — CPGE Anglais</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f5f2eb;--bg2:#edeae0;--ink:#1a1814;--ink2:#4a4640;--ink3:#8a8480;--accent:#c8411a;--accent2:#e8631e;--gold:#b8890a;--green:#2a7a4a;--blue:#1a4a8a;--purple:#6a3a8a;--teal:#1a7a6a;--orange:#c87010;--card:#faf8f4;--border:#d8d4ca}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;line-height:1.65}
+  nav{background:var(--ink);padding:0 1.5rem;display:flex;align-items:center;gap:1.5rem;height:52px;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  nav .logo{font-family:'DM Serif Display',serif;font-size:1rem;color:var(--accent2);white-space:nowrap}
+  nav .nav-links{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
+  nav a.nav-link{color:#c8c4bc;text-decoration:none;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:0 .75rem;height:52px;display:flex;align-items:center;border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap}
+  nav a.nav-link:hover{color:#fff;border-bottom-color:var(--accent2)}
+  nav a.nav-link.active{color:var(--accent2);border-bottom-color:var(--accent2)}
+  .hero{background:var(--ink);color:#f5f2eb;padding:3.5rem 2rem 2.5rem;text-align:center;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(200,65,26,.04) 40px,rgba(200,65,26,.04) 41px)}
+  .hero h1{font-family:'DM Serif Display',serif;font-size:clamp(1.8rem,4.5vw,3rem);margin-bottom:.4rem;position:relative}
+  .hero h1 em{font-style:italic;color:var(--accent2)}
+  .hero .sub{color:#a8a49c;font-size:.9rem;max-width:640px;margin:.5rem auto 0;position:relative}
+  .hero .tag{display:inline-block;background:var(--accent);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.2rem .65rem;border-radius:2px;margin-bottom:.8rem;position:relative}
+  .container{max-width:980px;margin:0 auto;padding:2rem 1.5rem 4rem}
+  .module-tabs{display:flex;gap:.4rem;margin-bottom:2rem;flex-wrap:wrap}
+  .module-tab{padding:.45rem 1rem;border:2px solid var(--border);background:var(--card);border-radius:4px;font-size:.78rem;font-weight:700;cursor:pointer;color:var(--ink2);transition:all .2s}
+  .module-tab:hover{border-color:var(--accent);color:var(--accent)}
+  .module-tab.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .module-panel{display:none}
+  .module-panel.active{display:block;animation:fadeIn .3s ease}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .section-header{margin-bottom:1.4rem}
+  .section-header .eyebrow{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.25rem}
+  .section-header h2{font-family:'DM Serif Display',serif;font-size:1.7rem;line-height:1.2}
+  .section-header p{color:var(--ink2);margin-top:.4rem;font-size:.9rem}
+  h3.sub-title{font-family:'DM Serif Display',serif;font-size:1.1rem;margin:1.4rem 0 .7rem;color:var(--blue)}
+
+  /* ISM CARDS */
+  .ism-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.9rem;margin:1.2rem 0 1.8rem}
+  .ism-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden}
+  .ism-card .ism-head{padding:.7rem 1rem;color:#fff;display:flex;align-items:baseline;gap:.6rem}
+  .ism-card .ism-term{font-family:'JetBrains Mono',monospace;font-size:1rem;font-weight:700}
+  .ism-card .ism-fr{font-size:.78rem;opacity:.8;font-style:italic}
+  .ism-card .ism-body{padding:.9rem 1rem;font-size:.84rem;color:var(--ink2);line-height:1.65}
+  .ism-card .ism-body strong{color:var(--ink)}
+  .ism-card .ism-example{margin-top:.5rem;padding:.4rem .65rem;background:var(--bg2);border-radius:4px;font-size:.8rem;font-style:italic;color:var(--ink3);border-left:2px solid var(--border)}
+
+  /* INSTITUTION CARDS */
+  .inst-table{width:100%;border-collapse:collapse;margin:1rem 0 1.8rem;font-size:.83rem}
+  .inst-table th{padding:.6rem .9rem;text-align:left;font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700;background:var(--blue);color:#fff}
+  .inst-table td{padding:.75rem .9rem;border-bottom:1px solid var(--border);vertical-align:top}
+  .inst-table tr:last-child td{border-bottom:none}
+  .inst-table td:nth-child(1){font-family:'JetBrains Mono',monospace;font-size:.8rem;font-weight:700;color:var(--blue);background:#eef4ff;width:22%}
+  .inst-table td:nth-child(2){font-size:.82rem;color:var(--green);font-weight:600;background:#f0fff8;width:22%}
+  .inst-table td:nth-child(3){background:var(--bg2);font-style:italic;color:var(--ink3);font-size:.82rem;width:56%;line-height:1.55}
+  .inst-table tr:nth-child(even) td:nth-child(3){background:var(--card)}
+
+  /* POWER CARDS */
+  .power-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.9rem;margin:1.2rem 0 1.8rem}
+  .power-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden}
+  .power-card .pc-head{padding:.8rem 1rem;color:#fff;text-align:center}
+  .power-card .pc-term{font-family:'DM Serif Display',serif;font-size:1.3rem}
+  .power-card .pc-sub{font-size:.72rem;opacity:.8;margin-top:.2rem}
+  .power-card .pc-body{padding:.9rem 1rem;font-size:.84rem;color:var(--ink2);line-height:1.65}
+  .power-card .pc-body strong{color:var(--ink)}
+  .power-card .pc-ex{margin-top:.5rem;padding:.4rem .65rem;background:var(--bg2);border-radius:4px;font-size:.8rem;font-style:italic;color:var(--ink3)}
+  @media(max-width:600px){.power-grid{grid-template-columns:1fr}}
+
+  .tip-box{background:#fffbf0;border:1px solid #e8d080;border-left:4px solid var(--gold);border-radius:6px;padding:.9rem 1.2rem;margin:.9rem 0 1.4rem;font-size:.87rem;color:#5a4a10;display:flex;gap:.6rem;align-items:flex-start}
+  .warn-box{background:#fff5f0;border:1px solid #f0b090;border-left:4px solid var(--accent);border-radius:6px;padding:.9rem 1.2rem;margin:.9rem 0 1.4rem;font-size:.87rem;color:#5a2010;display:flex;gap:.6rem}
+  .tip-icon{font-size:1rem;flex-shrink:0;margin-top:.1rem}
+  .divider{border:none;border-top:2px solid var(--border);margin:2rem 0}
+  .exercise-block{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin-bottom:1.8rem}
+  .exercise-header{background:var(--bg2);border-bottom:1px solid var(--border);padding:.8rem 1.3rem;display:flex;align-items:center;gap:.7rem}
+  .exercise-header .step-badge{background:var(--blue);color:#fff;font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.2rem .6rem;border-radius:3px}
+  .exercise-header h4{font-size:.88rem;font-weight:700}
+  .exercise-body{padding:1.3rem}
+  .quiz-item{margin-bottom:1.3rem;padding-bottom:1.3rem;border-bottom:1px solid var(--border)}
+  .quiz-item:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+  .quiz-item .q-num{font-size:.7rem;font-weight:700;letter-spacing:.08em;color:var(--accent);text-transform:uppercase;margin-bottom:.25rem}
+  .quiz-item .q-text{font-size:.9rem;color:var(--ink);margin-bottom:.45rem;line-height:1.5}
+  .mcq-options{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.45rem}
+  .mcq-opt{display:flex;align-items:flex-start;gap:.55rem;padding:.45rem .85rem;border:2px solid var(--border);border-radius:4px;cursor:pointer;transition:all .2s;font-size:.86rem;color:var(--ink2);background:var(--bg);line-height:1.4}
+  .mcq-opt:hover{border-color:var(--accent);color:var(--ink);background:#fff}
+  .mcq-opt.selected{border-color:var(--accent);background:#fff5f2;color:var(--accent)}
+  .mcq-opt.correct{border-color:var(--green);background:#f0fff4;color:var(--green)}
+  .mcq-opt.incorrect{border-color:#c0392b;background:#fff5f5;color:#c0392b}
+  .feedback{margin-top:.4rem;font-size:.8rem;padding:.35rem .75rem;border-radius:4px;display:none}
+  .feedback.show{display:block}
+  .feedback.ok{background:#f0fff4;color:#2a7a4a;border-left:3px solid var(--green)}
+  .feedback.ko{background:#fff5f5;color:#c0392b;border-left:3px solid #c0392b}
+  .feedback .al{font-weight:700}
+  .btn{display:inline-flex;align-items:center;gap:.35rem;padding:.5rem 1.2rem;border-radius:4px;font-size:.82rem;font-weight:700;cursor:pointer;border:none;transition:all .2s}
+  .btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:var(--accent2)}
+  .btn-ghost{background:transparent;border:2px solid var(--border);color:var(--ink2)}.btn-ghost:hover{border-color:var(--ink2);color:var(--ink)}
+  .btn-group{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+  .score-block{text-align:center;padding:1.3rem;border-top:1px solid var(--border);display:none}
+  .score-block.show{display:block}
+  .score-number{font-family:'DM Serif Display',serif;font-size:2.8rem;color:var(--accent);line-height:1}
+  .score-label{font-size:.82rem;color:var(--ink3);margin-top:.25rem}
+  .score-msg{font-size:.9rem;font-weight:700;margin-top:.4rem}
+  .module-nav{display:flex;justify-content:space-between;margin-top:2rem;gap:1rem}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">CPGE — Définitions politiques</div>
+  <div class="nav-links">
+    <a href="#" class="nav-link active" onclick="showMod('isms',this)">① Les -isms</a>
+    <a href="#" class="nav-link" onclick="showMod('institutions',this)">② Institutions & vocabulaire</a>
+    <a href="#" class="nav-link" onclick="showMod('power',this)">③ Soft / Hard / Smart power</a>
+  </div>
+</nav>
+<div class="hero">
+  <div class="tag">Outillage conceptuel — CPGE ECT</div>
+  <h1>Grandes <em>définitions</em> politiques & sociales</h1>
+  <p class="sub">Les -isms essentiels · Institutions clés · Soft power, hard power, smart power</p>
+</div>
+<div class="container">
+<div class="module-tabs">
+  <button class="module-tab active" onclick="showMod('isms',this)">① Les -isms essentiels</button>
+  <button class="module-tab" onclick="showMod('institutions',this)">② Institutions & vocabulaire</button>
+  <button class="module-tab" onclick="showMod('power',this)">③ Soft / Hard / Smart power</button>
+</div>
+
+<!-- ═══ MODULE 1 — LES -ISMS ════════════════════════════ -->
+<div id="mod-isms" class="module-panel active">
+  <div class="section-header">
+    <div class="eyebrow">Module 1 — Idéologies et courants de pensée</div>
+    <h2>Les « -isms » essentiels</h2>
+    <p>Les grandes idéologies politiques et sociales qui structurent les débats contemporains. À maîtriser pour l'essai et la khôlle — définition précise, acteurs, exemples, tensions internes.</p>
+  </div>
+
+  <div class="ism-grid">
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--blue)"><span class="ism-term">Liberalism</span><span class="ism-fr">/ libéralisme</span></div>
+      <div class="ism-body">
+        Idéologie fondée sur la <strong>liberté individuelle</strong>, les droits de l'homme, l'État de droit et le gouvernement représentatif. Distinguer le <em>classical liberalism</em> (liberté économique, État minimal — Adam Smith, Mill) du <em>social liberalism</em> (droits sociaux, régulation — John Rawls, Keynes).<br><br>
+        <strong>Attention :</strong> en politique américaine, <em>liberal</em> désigne la gauche modérée (équivalent de social-démocrate). En Europe, <em>liberal</em> renvoie plutôt au libéralisme économique.
+        <div class="ism-example">The liberal international order — built on free trade, multilateralism and democratic norms — is under strain from both populism and authoritarianism.</div>
+      </div>
+    </div>
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--accent)"><span class="ism-term">Conservatism</span><span class="ism-fr">/ conservatisme</span></div>
+      <div class="ism-body">
+        Attachement aux <strong>institutions existantes</strong>, aux traditions, à la prudence face au changement. Edmund Burke (1790) — fondateur du conservatisme moderne. Pas une idéologie fixe : le conservatisme s'adapte à ce qu'il s'agit de conserver.<br><br>
+        <strong>Tensions internes :</strong> conservatisme social (valeurs familiales, religion) vs conservatisme économique (libre marché, État minimal) vs <em>neoconservatism</em> (interventionnisme démocratique).
+        <div class="ism-example">British Conservatism has shifted dramatically since Thatcher — from free-market orthodoxy to an increasingly statist and nationalist stance under Johnson.</div>
+      </div>
+    </div>
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--green)"><span class="ism-term">Socialism</span><span class="ism-fr">/ socialisme</span></div>
+      <div class="ism-body">
+        Idéologie fondée sur la <strong>propriété collective</strong> des moyens de production, la réduction des inégalités et la solidarité sociale. Large spectre : du <em>democratic socialism</em> (Bernie Sanders, Jeremy Corbyn) au <em>social democracy</em> (Attlee, Olaf Scholz) en passant par le marxisme.<br><br>
+        <strong>Social democracy ≠ socialism :</strong> la social-démocratie accepte le capitalisme mais le régule fortement via l'État.
+        <div class="ism-example">The Nordic model combines a free-market economy with an extensive welfare state — a form of social democracy often mischaracterised as socialism in American political debate.</div>
+      </div>
+    </div>
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--purple)"><span class="ism-term">Populism</span><span class="ism-fr">/ populisme</span></div>
+      <div class="ism-body">
+        Idéologie qui oppose le <strong>"peuple pur et vertueux"</strong> aux <strong>"élites corrompues"</strong> (Cas Mudde). Peut être de gauche (Podemos, Chávez) ou de droite (Trump, Le Pen, Orbán). La démocratie libérale — avec ses institutions, sa presse libre, ses contre-pouvoirs — est perçue comme une obstruction.<br><br>
+        <strong>Trait commun :</strong> le leader se présente comme la voix directe du peuple, bypassant les institutions intermédiaires.
+        <div class="ism-example">Populism thrives on a perceived gap between the will of the people and the decisions of a self-serving elite — making it adaptable to very different political contexts.</div>
+      </div>
+    </div>
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--orange)"><span class="ism-term">Nationalism</span><span class="ism-fr">/ nationalisme</span></div>
+      <div class="ism-body">
+        Idéologie selon laquelle les intérêts de la nation doivent primer. Distinguer le <em>civic nationalism</em> (appartenance basée sur des valeurs partagées — droit du sol) du <em>ethnic nationalism</em> (appartenance basée sur la naissance et l'ethnie — potentiellement exclusionnaire).<br><br>
+        Le nationalisme peut être libérateur (décolonisation) ou oppresseur (nationalisme ethnique, chauvinisme). <em>America First</em>, <em>Brexit</em>, le nationalisme hindou (Hindutva) — autant de formes contemporaines.
+        <div class="ism-example">The distinction between civic and ethnic nationalism is crucial: the former is inclusive by principle, while the latter tends to define the nation by exclusion.</div>
+      </div>
+    </div>
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--teal)"><span class="ism-term">Feminism</span><span class="ism-fr">/ féminisme</span></div>
+      <div class="ism-body">
+        Mouvement et idéologie visant l'<strong>égalité entre les sexes</strong>. Les "vagues" : 1re vague (droit de vote — suffragettes), 2e vague (années 1960-1980 — droits reproductifs, travail), 3e vague (années 1990 — intersectionnalité), 4e vague (MeToo, 2017).<br><br>
+        <strong>Courants :</strong> féminisme libéral, radical, intersectionnel, écoféminisme. Débats contemporains : femmes transgenres dans les espaces féminins, féminisme d'État vs féminisme grassroots.
+        <div class="ism-example">The MeToo movement (2017) demonstrated the fourth wave's reliance on social media to expose systemic sexual harassment across institutions.</div>
+      </div>
+    </div>
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--gold)"><span class="ism-term">Capitalism</span><span class="ism-fr">/ capitalisme</span></div>
+      <div class="ism-body">
+        Système économique fondé sur la <strong>propriété privée des moyens de production</strong>, le marché libre et la recherche du profit. Variantes : capitalisme de marché pur, capitalisme rhénan (avec régulation et partenariat social), capitalisme d'État (Chine).<br><br>
+        Critiques : exploitation (Marx), inégalités, crises cycliques, externalités environnementales. Défenses : croissance, innovation, liberté individuelle.
+        <div class="ism-example">Late capitalism — characterised by financialisation, monopoly platforms and growing inequality — has revived socialist alternatives that seemed obsolete in the 1990s.</div>
+      </div>
+    </div>
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--ink)"><span class="ism-term">Neoliberalism</span><span class="ism-fr">/ néolibéralisme</span></div>
+      <div class="ism-body">
+        Courant économique et politique dominant depuis les années 1980 : <strong>primauté du marché</strong>, privatisations, dérégulation, libre-échange, réduction de l'État. Thatcher + Reagan = le couple fondateur.<br><br>
+        Le néolibéralisme n'est pas un courant politique déclaré mais une <em>hégémonie</em> (Gramsci) — un ensemble de présupposés partagés même par la gauche modérée (Clinton, Blair). La crise de 2008 et la pandémie ont remis en cause ce consensus.
+        <div class="ism-example">The post-2008 consensus shift towards greater state intervention has led many economists to declare the end of the neoliberal era — though its institutional legacies remain deeply entrenched.</div>
+      </div>
+    </div>
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--accent)"><span class="ism-term">Authoritarianism</span><span class="ism-fr">/ autoritarisme</span></div>
+      <div class="ism-body">
+        Système politique caractérisé par la <strong>concentration du pouvoir</strong>, la limitation des libertés civiles et l'absence de contrôle démocratique effectif. Spectre large : de l'autocratie électorale (Orbán, Modi) à la dictature (Kim Jong-un) en passant par l'autoritarisme de parti unique (Chine).<br><br>
+        <em>Competitive authoritarianism</em> (Levitsky & Way) — régimes qui maintiennent les apparences de la démocratie (élections, parlement) tout en tordant les règles du jeu.
+        <div class="ism-example">The global retreat of democracy since 2006 — documented by Freedom House — reflects the rise of competitive authoritarianism rather than outright military coups.</div>
+      </div>
+    </div>
+    <div class="ism-card">
+      <div class="ism-head" style="background:var(--blue)"><span class="ism-term">Isolationism</span><span class="ism-fr">/ isolationnisme</span></div>
+      <div class="ism-body">
+        Politique étrangère consistant à <strong>minimiser les engagements internationaux</strong> et à se concentrer sur les affaires intérieures. Tradition américaine ancienne (Doctrine Monroe, 1823). Distinguer de la neutralité (ne pas choisir de camp) et du non-alignement.<br><br>
+        <em>America First</em> de Trump comme incarnation contemporaine. Mais aussi : Brexit comme forme d'isolationnisme européen, replis nationaux post-Covid.
+        <div class="ism-example">Isolationism is not the same as neutrality: it implies an active refusal of international engagement, not merely an absence of preference between blocs.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="warn-box">
+    <span class="tip-icon">⚠️</span>
+    <div><strong>Les confusions les plus fréquentes à l'essai :</strong><br>
+    <em>Socialism ≠ social democracy</em> (la social-démocratie accepte le marché)<br>
+    <em>Liberal</em> (USA) = gauche modérée ≠ <em>liberal</em> (Europe) = libéralisme économique<br>
+    <em>Nationalism</em> ≠ <em>patriotism</em> (le nationalisme implique une hostilité envers les autres nations)<br>
+    <em>Populism</em> n'est pas une idéologie complète — c'est une <em>thin ideology</em> qui peut s'associer à la gauche ou à la droite</div>
+  </div>
+
+  <hr class="divider">
+  <div class="exercise-block">
+    <div class="exercise-header"><span class="step-badge">QCM</span><h4>Les -isms — définitions et distinctions</h4></div>
+    <div class="exercise-body">
+      <div id="ex-isms"></div>
+      <div class="btn-group"><button class="btn btn-primary" onclick="checkEx('isms')">Vérifier</button><button class="btn btn-ghost" onclick="resetEx('isms')">Recommencer</button></div>
+      <div class="score-block" id="score-isms"></div>
+    </div>
+  </div>
+  <div class="module-nav"><span></span><button class="btn btn-primary" onclick="showMod('institutions',document.querySelectorAll('.module-tab')[1])">Suivant : Institutions →</button></div>
+</div>
+
+<!-- ═══ MODULE 2 — INSTITUTIONS ══════════════════════════ -->
+<div id="mod-institutions" class="module-panel">
+  <div class="section-header">
+    <div class="eyebrow">Module 2 — Vocabulaire institutionnel</div>
+    <h2>Institutions clés et leur vocabulaire</h2>
+    <p>Les termes institutionnels indispensables pour parler des systèmes politiques britannique, américain et international avec précision.</p>
+  </div>
+
+  <h3 class="sub-title">🇬🇧 Institutions britanniques</h3>
+  <table class="inst-table">
+    <tr><th>Terme</th><th>Traduction</th><th>Définition / nuance</th></tr>
+    <tr><td>devolution</td><td>décentralisation</td><td><em>Transfert de pouvoirs du Parlement de Westminster vers des assemblées élues (Écosse, Pays de Galles, Irlande du Nord). ≠ fédéralisme : Westminster reste souverain.</em></td></tr>
+    <tr><td>parliamentary sovereignty</td><td>souveraineté parlementaire</td><td><em>Principe cardinal du droit constitutionnel britannique : le Parlement peut voter n'importe quelle loi, qu'aucun tribunal ne peut invalider.</em></td></tr>
+    <tr><td>the Prime Minister</td><td>le Premier ministre</td><td><em>Chef du gouvernement — leader du parti majoritaire à la Chambre des Communes. N'est pas élu directement par le peuple.</em></td></tr>
+    <tr><td>First Past The Post</td><td>scrutin uninominal majoritaire à un tour</td><td><em>Système électoral britannique — le candidat arrivé en tête dans une circonscription gagne, même sans majorité absolue des voix.</em></td></tr>
+    <tr><td>a hung parliament</td><td>un parlement sans majorité</td><td><em>Aucun parti n'a de majorité absolue — oblige à une coalition ou un gouvernement minoritaire.</em></td></tr>
+    <tr><td>collective responsibility</td><td>solidarité gouvernementale</td><td><em>Les ministres doivent soutenir publiquement toutes les décisions du gouvernement — ou démissionner.</em></td></tr>
+    <tr><td>the West Lothian Question</td><td>la question de West Lothian</td><td><em>Asymétrie de la devolution : les MPs écossais peuvent voter sur des questions purement anglaises, mais les MPs anglais ne peuvent voter sur les questions devolved écossaises.</em></td></tr>
+    <tr><td>Good Friday Agreement</td><td>Accord du Vendredi Saint</td><td><em>Accord de paix (1998) mettant fin aux Troubles en Irlande du Nord — fondé sur le partage du pouvoir entre unionistes et républicains.</em></td></tr>
+  </table>
+
+  <h3 class="sub-title">🇺🇸 Institutions américaines</h3>
+  <table class="inst-table">
+    <tr><th>Terme</th><th>Traduction</th><th>Définition / nuance</th></tr>
+    <tr><td>SCOTUS</td><td>Cour Suprême des États-Unis</td><td><em>Supreme Court of the United States — 9 juges nommés à vie, peuvent invalider toute loi inconstitutionnelle. Décisions politiquement très sensibles.</em></td></tr>
+    <tr><td>federalism</td><td>fédéralisme</td><td><em>Partage du pouvoir entre le gouvernement fédéral et les 50 États. Les États ont leurs propres constitutions, gouverneurs et législatures.</em></td></tr>
+    <tr><td>checks and balances</td><td>séparation et équilibre des pouvoirs</td><td><em>Système par lequel chaque branche (exécutif, législatif, judiciaire) contrôle les deux autres. Fondement de la Constitution américaine.</em></td></tr>
+    <tr><td>the Electoral College</td><td>le collège électoral</td><td><em>Corps de grands électeurs qui élit formellement le Président. Un candidat peut gagner la présidence sans la majorité du vote populaire (2000, 2016).</em></td></tr>
+    <tr><td>impeachment</td><td>mise en accusation</td><td><em>Procédure permettant au Congrès de destituer le Président. La Chambre vote la mise en accusation, le Sénat juge. Trump : 2 fois (2019, 2021).</em></td></tr>
+    <tr><td>gerrymandering</td><td>découpage électoral partisan</td><td><em>Manipulation des circonscriptions électorales pour favoriser un parti — pratique légale dans la plupart des États américains.</em></td></tr>
+    <tr><td>filibuster</td><td>obstruction par le discours</td><td><em>Technique sénatoriale permettant de bloquer indéfiniment un vote en prenant la parole sans limite de temps. Peut être contourné par la procédure de cloture (60 voix).</em></td></tr>
+    <tr><td>judicial review</td><td>contrôle de constitutionnalité</td><td><em>Pouvoir de la SCOTUS d'invalider les lois contraires à la Constitution. N'existe pas au Royaume-Uni (où le Parlement est souverain).</em></td></tr>
+  </table>
+
+  <h3 class="sub-title">🌍 Institutions internationales</h3>
+  <table class="inst-table">
+    <tr><th>Terme</th><th>Traduction</th><th>Définition / nuance</th></tr>
+    <tr><td>NATO / OTAN</td><td>Organisation du traité de l'Atlantique Nord</td><td><em>Alliance militaire fondée en 1949 — l'article 5 stipule qu'une attaque contre un membre est une attaque contre tous. 32 membres en 2024.</em></td></tr>
+    <tr><td>the UN Security Council</td><td>le Conseil de sécurité de l'ONU</td><td><em>15 membres dont 5 permanents (USA, RU, France, Russie, Chine) avec droit de veto. Paralysé sur l'Ukraine et Gaza.</em></td></tr>
+    <tr><td>multilateralism</td><td>multilatéralisme</td><td><em>Approche de la politique internationale fondée sur la coopération entre plusieurs États via des institutions communes — par opposition à l'unilatéralisme.</em></td></tr>
+    <tr><td>the ICC</td><td>la Cour pénale internationale</td><td><em>Cour internationale jugeant les crimes de guerre, crimes contre l'humanité et génocides. Les USA, Israël et la Russie n'ont pas ratifié le Statut de Rome.</em></td></tr>
+    <tr><td>the IMF / World Bank</td><td>FMI / Banque mondiale</td><td><em>Institutions de Bretton Woods (1944) — FMI : stabilité financière internationale. Banque mondiale : développement. Très critiquées pour leurs politiques d'ajustement structurel.</em></td></tr>
+    <tr><td>the G7 / G20</td><td>le G7 / G20</td><td><em>G7 : 7 démocraties industrialisées (USA, RU, France, Allemagne, Italie, Canada, Japon + UE). G20 : 20 économies majeures incluant les pays émergents.</em></td></tr>
+  </table>
+
+  <hr class="divider">
+  <div class="exercise-block">
+    <div class="exercise-header"><span class="step-badge">QCM</span><h4>Institutions et vocabulaire politique</h4></div>
+    <div class="exercise-body">
+      <div id="ex-institutions"></div>
+      <div class="btn-group"><button class="btn btn-primary" onclick="checkEx('institutions')">Vérifier</button><button class="btn btn-ghost" onclick="resetEx('institutions')">Recommencer</button></div>
+      <div class="score-block" id="score-institutions"></div>
+    </div>
+  </div>
+  <div class="module-nav">
+    <button class="btn btn-ghost" onclick="showMod('isms',document.querySelectorAll('.module-tab')[0])">← Les -isms</button>
+    <button class="btn btn-primary" onclick="showMod('power',document.querySelectorAll('.module-tab')[2])">Suivant : Soft / Hard / Smart power →</button>
+  </div>
+</div>
+
+<!-- ═══ MODULE 3 — SOFT / HARD / SMART POWER ═══════════ -->
+<div id="mod-power" class="module-panel">
+  <div class="section-header">
+    <div class="eyebrow">Module 3 — Relations internationales</div>
+    <h2>Soft power · Hard power · Smart power</h2>
+    <p>Les trois concepts clés pour analyser la puissance dans les relations internationales — théorisés par Joseph Nye (Harvard). Indispensables pour tout essai ou khôlle sur la politique étrangère.</p>
+  </div>
+
+  <div class="power-grid">
+    <div class="power-card">
+      <div class="pc-head" style="background:var(--blue)">
+        <div class="pc-term">Hard Power</div>
+        <div class="pc-sub">La puissance coercitive</div>
+      </div>
+      <div class="pc-body">
+        La capacité à <strong>contraindre ou forcer</strong> d'autres acteurs à faire ce que vous voulez — par la force militaire, les sanctions économiques ou la coercition.<br><br>
+        <strong>Instruments :</strong> armée, armes nucléaires, sanctions économiques, embargo, menace militaire.<br><br>
+        <strong>Limites :</strong> coûteux, peut provoquer des résistances, ne règle pas les causes profondes des conflits. La guerre en Irak (2003) illustre les limites du hard power.
+        <div class="pc-ex">The US hard power — the world's largest military budget — failed to achieve lasting stability in Afghanistan despite 20 years of presence.</div>
+      </div>
+    </div>
+    <div class="power-card">
+      <div class="pc-head" style="background:var(--accent)">
+        <div class="pc-term">Soft Power</div>
+        <div class="pc-sub">La puissance d'attraction</div>
+      </div>
+      <div class="pc-body">
+        La capacité à <strong>attirer et séduire</strong> — à obtenir ce qu'on veut parce que les autres veulent la même chose. Théorisé par Joseph Nye (1990). Repose sur la culture, les valeurs et les politiques étrangères perçues comme légitimes.<br><br>
+        <strong>Instruments :</strong> culture (Hollywood, BBC, K-pop), valeurs démocratiques, diplomatie, aide au développement, universités, langue.<br><br>
+        <strong>Limites :</strong> lent, difficile à mesurer, peut être contredit par les politiques réelles (Guantanamo a nui au soft power américain).
+        <div class="pc-ex">Hollywood has long been America's most effective instrument of soft power — projecting a vision of freedom, prosperity and modernity that no military can replicate.</div>
+      </div>
+    </div>
+    <div class="power-card">
+      <div class="pc-head" style="background:var(--green)">
+        <div class="pc-term">Smart Power</div>
+        <div class="pc-sub">La combinaison stratégique</div>
+      </div>
+      <div class="pc-body">
+        La combinaison <strong>stratégique du hard et du soft power</strong> — utiliser les bons instruments dans les bons contextes. Concept popularisé par Hillary Clinton en 2009.<br><br>
+        <strong>Exemple :</strong> les USA utilisent l'aide au développement (soft power) pour maintenir leur influence dans des régions stratégiques, combinée à des bases militaires (hard power).<br><br>
+        <strong>Idée centrale :</strong> les États efficaces ne choisissent pas entre hard et soft power — ils les combinent intelligemment selon le contexte.
+        <div class="pc-ex">Smart power means knowing when to deploy military force, when to rely on diplomacy and economic incentives, and when to let cultural influence do the work.</div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="sub-title">Applications contemporaines</h3>
+  <table class="inst-table">
+    <tr><th>Acteur</th><th>Hard power</th><th>Soft power / smart power</th></tr>
+    <tr><td>États-Unis</td><td><em>~800Md$ de budget militaire, 750 bases dans 80 pays, drone strikes, sanctions</em></td><td><em>Hollywood, universités Ivy League, GAFAM, langue anglaise, American Dream, aide au développement</em></td></tr>
+    <tr><td>Chine</td><td><em>2e budget militaire mondial, expansion en mer de Chine, BRI comme levier d'influence</em></td><td><em>Belt and Road Initiative, Instituts Confucius, TikTok/Alibaba, exportation du modèle économique</em></td></tr>
+    <tr><td>Royaume-Uni</td><td><em>Armes nucléaires (Trident), membre permanent CSONU, alliances OTAN/AUKUS</em></td><td><em>BBC World Service, universités (Oxford, Cambridge), Premier League, Commonwealth, langue anglaise</em></td></tr>
+    <tr><td>Russie</td><td><em>Armes nucléaires, guerre en Ukraine, Wagner Group, cyberattaques</em></td><td><em>RT (Russia Today), désinformation, diplomatie de l'énergie (gazoduc NordStream), nostalgie soviétique</em></td></tr>
+  </table>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <div><strong>Pour l'essai — les trois en une phrase :</strong><br>
+    <em>Hard power</em> = la carotte et le bâton militaires et économiques. <em>Soft power</em> = l'attractivité culturelle et idéologique. <em>Smart power</em> = savoir quel instrument utiliser, quand et comment — en combinant les deux précédents de façon stratégique. Joseph Nye (2004) : <em>"Smart power is neither hard nor soft. It is the skillful combination of both."</em></div>
+  </div>
+
+  <hr class="divider">
+  <div class="exercise-block">
+    <div class="exercise-header"><span class="step-badge">QCM</span><h4>Soft power / Hard power / Smart power</h4></div>
+    <div class="exercise-body">
+      <div id="ex-power"></div>
+      <div class="btn-group"><button class="btn btn-primary" onclick="checkEx('power')">Vérifier</button><button class="btn btn-ghost" onclick="resetEx('power')">Recommencer</button></div>
+      <div class="score-block" id="score-power"></div>
+    </div>
+  </div>
+  <div class="module-nav">
+    <button class="btn btn-ghost" onclick="showMod('institutions',document.querySelectorAll('.module-tab')[1])">← Institutions</button>
+    <span></span>
+  </div>
+</div>
+</div>
+
+<script>
+const DATA = {
+  isms:[
+    {q:"En politique américaine, 'liberal' désigne :",opts:["Le libéralisme économique — marché libre, État minimal","La gauche modérée — l'équivalent de la social-démocratie européenne","Le libertarianisme","Le conservatisme classique"],ans:1},
+    {q:"Le populisme est défini par Cas Mudde comme une opposition entre :",opts:["Le peuple et l'État","Le peuple pur et les élites corrompues","La nation et l'étranger","Les citoyens et les institutions"],ans:1},
+    {q:"Le néolibéralisme est associé à :",opts:["L'État-providence et la redistribution","La propriété collective des moyens de production","La primauté du marché, les privatisations et la dérégulation — Thatcher + Reagan","L'interventionnisme militaire démocratique"],ans:2},
+    {q:"La différence entre socialisme et social-démocratie est :",opts:["Il n'y en a pas","La social-démocratie accepte le capitalisme mais le régule fortement, le socialisme rejette la propriété privée des moyens de production","Le socialisme est démocratique, le social-démocratie ne l'est pas","La social-démocratie est plus radicale que le socialisme"],ans:1},
+    {q:"Le civic nationalism s'oppose au ethnic nationalism en ce que :",opts:["Il est basé sur l'ethnie et l'origine","Il est basé sur des valeurs partagées et est inclusif par principe","Il est exclusivement associé à la droite","Il rejette toute forme d'identité nationale"],ans:1},
+    {q:"Le 'competitive authoritarianism' (Levitsky & Way) désigne :",opts:["Une dictature militaire classique","Des régimes qui maintiennent les apparences de la démocratie tout en tordant les règles du jeu","Un régime de parti unique pur","Une démocratie en transition"],ans:1},
+    {q:"Le féminisme 'intersectionnel' prend en compte :",opts:["Uniquement le genre","L'intersection du genre avec d'autres facteurs (race, classe, orientation sexuelle…) pour analyser les oppressions","Uniquement la race et le genre","Les seules inégalités économiques entre hommes et femmes"],ans:1},
+    {q:"Edmund Burke est considéré comme le fondateur de :",opts:["Le libéralisme classique","Le socialisme démocratique","Le conservatisme moderne","Le nationalisme civique"],ans:2},
+  ],
+  institutions:[
+    {q:"La 'devolution' britannique signifie :",opts:["L'indépendance de l'Écosse et du Pays de Galles","Le transfert de pouvoirs de Westminster vers des assemblées élues — tout en maintenant la souveraineté du Parlement","Un système fédéral où Westminster n'est plus souverain","La décentralisation administrative sans pouvoirs législatifs"],ans:1},
+    {q:"La différence entre 'devolution' (RU) et 'federalism' (USA) est :",opts:["Il n'y en a pas","Dans la devolution, Westminster reste souverain et peut récupérer les pouvoirs transférés. Dans le fédéralisme, les États ont une souveraineté constitutionnelle propre.","Le fédéralisme concerne uniquement les questions militaires","La devolution s'applique uniquement à l'Écosse"],ans:1},
+    {q:"Le 'filibuster' américain est :",opts:["Un vote de censure du Président par le Sénat","Une technique d'obstruction par discours illimité pour bloquer un vote au Sénat","Une procédure d'impeachment accélérée","Le droit de veto du Président sur les lois"],ans:1},
+    {q:"Le 'gerrymandering' désigne :",opts:["L'achat de votes","La manipulation des circonscriptions électorales pour favoriser un parti","La fraude électorale par faux bulletins","La suppression des listes électorales"],ans:1},
+    {q:"L'Electoral College américain peut avoir pour résultat :",opts:["Qu'un candidat gagne sans obtenir la pluralité du vote populaire (ce qui s'est produit en 2000 et 2016)","Que le Président est élu par les membres du Congrès","Qu'un candidat obtenant moins de 30% des voix puisse gagner","Que l'élection soit annulée en cas d'égalité"],ans:0},
+    {q:"La 'parliamentary sovereignty' (RU) signifie que :",opts:["Le Parlement peut être dissous par la Cour Suprême","Aucun tribunal ne peut invalider les lois du Parlement — contrairement aux USA","Le Premier ministre contrôle entièrement le Parlement","Le monarque peut refuser de signer les lois"],ans:1},
+    {q:"L'article 5 de l'OTAN stipule que :",opts:["Les membres doivent dépenser 2% du PIB en défense","Une attaque contre un membre est considérée comme une attaque contre tous","L'OTAN peut intervenir dans n'importe quel pays","Les membres partagent leur arsenal nucléaire"],ans:1},
+    {q:"La 'West Lothian Question' pose le problème de :",opts:["La frontière entre l'Angleterre et l'Écosse","L'asymétrie de la devolution : les MPs écossais peuvent voter sur des questions purement anglaises, mais pas l'inverse","Le financement de l'Écosse par Westminster","L'indépendance écossaise"],ans:1},
+  ],
+  power:[
+    {q:"Le concept de 'soft power' a été théorisé par :",opts:["Henry Kissinger","Samuel Huntington","Joseph Nye (1990)","Zbigniew Brzezinski"],ans:2},
+    {q:"Le soft power repose principalement sur :",opts:["La force militaire et les sanctions économiques","L'attractivité culturelle, les valeurs et la légitimité des politiques","La menace nucléaire","Les alliances militaires"],ans:1},
+    {q:"Le 'smart power' a été popularisé politiquement par :",opts:["Barack Obama","Joe Biden","Hillary Clinton (2009)","Condoleezza Rice"],ans:2},
+    {q:"Lequel de ces exemples illustre le hard power ?",opts:["Le rayonnement de Hollywood dans le monde","Le réseau des Instituts Goethe allemands","Les sanctions économiques américaines contre l'Iran","L'aide au développement britannique"],ans:2},
+    {q:"Lequel de ces exemples illustre le soft power ?",opts:["Les bases militaires américaines en Allemagne","Le drone strike américain au Yémen","La BBC World Service","Les sanctions de l'UE contre la Russie"],ans:2},
+    {q:"La 'Belt and Road Initiative' (BRI) de la Chine est un instrument de :",opts:["Hard power militaire","Soft power / smart power — influence économique et diplomatique","Politique intérieure","Défense nucléaire"],ans:1},
+    {q:"Pourquoi Guantanamo a-t-il nui au soft power américain ?",opts:["Car c'est une base militaire coûteuse","Car les pratiques de détention ont contredit les valeurs de liberté et de droits de l'homme que les USA prétendent défendre","Car il héberge des terroristes","Car il a créé des tensions avec Cuba"],ans:1},
+    {q:"Joseph Nye (2004) définit le smart power comme :",opts:["L'utilisation exclusive du soft power","La combinaison stratégique du hard et du soft power — savoir quel instrument utiliser, quand et comment","La puissance militaire modernisée","Le remplacement du hard power par le smart power"],ans:1},
+  ]
+};
+
+function showMod(mod,triggerEl){
+  document.querySelectorAll('.module-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.module-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active'));
+  document.getElementById('mod-'+mod).classList.add('active');
+  if(triggerEl) triggerEl.classList.add('active');
+  return false;
+}
+function renderEx(mod){
+  const c=document.getElementById('ex-'+mod);
+  if(c.dataset.rendered) return; c.dataset.rendered='1';
+  c.innerHTML=DATA[mod].map((item,i)=>`
+    <div class="quiz-item"><div class="q-num">Question ${i+1}</div><div class="q-text">${item.q}</div>
+    <div class="mcq-options">${item.opts.map((o,j)=>`<label class="mcq-opt" data-q="${mod}-${i}" data-opt="${j}" onclick="selectMcq(this)"><span>${o}</span></label>`).join('')}</div>
+    <div class="feedback" id="fb-${mod}-${i}"></div></div>`).join('');
+}
+function selectMcq(el){document.querySelectorAll(`[data-q="${el.dataset.q}"]`).forEach(o=>o.classList.remove('selected'));el.classList.add('selected')}
+function checkEx(mod){
+  const items=DATA[mod]; let correct=0;
+  items.forEach((item,i)=>{
+    const opts=document.querySelectorAll(`[data-q="${mod}-${i}"]`);
+    const fb=document.getElementById('fb-'+mod+'-'+i);
+    let chosen=null; opts.forEach(o=>{if(o.classList.contains('selected')) chosen=parseInt(o.dataset.opt)});
+    opts.forEach(o=>o.classList.remove('correct','incorrect'));
+    if(chosen===null){fb.className='feedback show ko';fb.innerHTML='Sélectionne une réponse.';return}
+    if(chosen===item.ans){opts[chosen].classList.add('correct');fb.className='feedback show ok';fb.innerHTML='✓ Correct !';correct++}
+    else{opts[chosen].classList.add('incorrect');opts[item.ans].classList.add('correct');fb.className='feedback show ko';fb.innerHTML=`✗ Réponse : <span class="al">${item.opts[item.ans]}</span>`}
+  });
+  const s=document.getElementById('score-'+mod);
+  const pct=Math.round(correct/items.length*100);
+  const msg=pct>=80?'🎉 Excellent !':pct>=60?'👍 Pas mal !':'💪 Relis le cours.';
+  s.className='score-block show';s.innerHTML=`<div class="score-number">${correct}/${items.length}</div><div class="score-label">${pct}%</div><div class="score-msg">${msg}</div>`;
+}
+function resetEx(mod){const c=document.getElementById('ex-'+mod);c.dataset.rendered='';renderEx(mod);document.getElementById('score-'+mod).className='score-block'}
+window.onload=function(){['isms','institutions','power'].forEach(m=>renderEx(m))};
+</script>
+</body>
+</html>
